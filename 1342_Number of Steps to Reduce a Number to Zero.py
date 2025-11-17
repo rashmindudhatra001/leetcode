@@ -6,7 +6,6 @@
 
 
 
-
 class Solution:
     def numberOfSteps(self, num):
         steps = 0
