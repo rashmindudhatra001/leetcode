@@ -1,0 +1,33 @@
+# Given an integer numRows, return the first numRows of Pascal's triangle.
+
+# In Pascal's triangle, each number is the sum of the two numbers directly above it as shown:
+
+
+
+
+
+
+
+class Solution:
+    def generate(self, numRows):
+        triangle = []
+
+        for i in range(numRows):
+            row = [1] * (i + 1)       # Each row starts with all 1
+            for j in range(1, i):
+                row[j] = triangle[i-1][j-1] + triangle[i-1][j] #Middle = sum of two values directly above.
+            triangle.append(row)# Add this row to the triangle
+
+        return triangle
+
+
+obj = Solution()
+print(obj.generate(5))
+
+
+
+
+
+
+    
+  
